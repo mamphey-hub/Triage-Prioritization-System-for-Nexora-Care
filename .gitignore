@@ -5,7 +5,10 @@ __pycache__/
 
 # C extensions
 *.so
+# environment
+nexora_env/
 
+Notebooks/Exploratory_Data_analysis.ipynb
 # Distribution / packaging
 .Python
 build/
